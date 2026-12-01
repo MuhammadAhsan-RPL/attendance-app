@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "826162674936",
+    "project_id": "attendance-app-bafed",
+    "storage_bucket": "attendance-app-bafed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826162674936:android:1cbea93a0e85ee415ecf0d",
+        "android_client_info": {
+          "package_name": "com.example.attendance_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "826162674936-4357kqf43gn3gcqol9rihi9ks0rn2cpb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKJvUJvDDsUSlQq9pZdGJljgW0acUUKLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "826162674936-4357kqf43gn3gcqol9rihi9ks0rn2cpb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "826162674936-lmse4eonrms6c30nfosi4b0h0q54l8hn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.attendanceApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
